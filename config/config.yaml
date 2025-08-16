@@ -1,0 +1,9 @@
+service_name: splitshare
+version: 1.0.0
+env: production
+port: 8080
+log_level: info
+log_dir: ./tmp
+# database
+#
+
